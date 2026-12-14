@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>AIRBAG - Official Band Website</title>
+    <style>
+        body {
+            background: #000 url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAGklEQVQYlWNgYGD4z8DAwMDIyMjAxAAGjBQBAB8/AQMJbf8qAAAAAElFTkSuQmCC');
+            color: #00ff00;
+            font-family: "Comic Sans MS", "Comic Sans", cursive;
+            margin: 0;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: rgba(0, 0, 0, 0.9);
+            border: 3px solid #ff00ff;
+            padding: 20px;
+            box-shadow: 0 0 30px #ff00ff;
+        }
+        
+        h1 {
+            text-align: center;
+            font-size: 48px;
+            color: #ff00ff;
+            text-shadow: 3px 3px #00ffff, 6px 6px #ffff00;
+            animation: glow 2s infinite alternate;
+            letter-spacing: 5px;
+            margin: 20px 0;
+        }
+        
+        @keyframes glow {
+            from { text-shadow: 3px 3px #00ffff, 6px 6px #ffff00; }
+            to { text-shadow: 3px 3px #ffff00, 6px 6px #ff00ff; }
+        }
+        
+        h2 {
+            color: #00ffff;
+            font-size: 32px;
+            text-decoration: underline;
+            text-shadow: 2px 2px #ff00ff;
+            margin-bottom: 15px;
+        }
+        
+        .section {
+            margin: 30px 0;
+            padding: 20px;
+            border: 2px solid #00ff00;
+            background: rgba(255, 0, 255, 0.1);
+        }
+        
+        .button {
+            background: linear-gradient(45deg, #ff00ff, #00ffff);
+            color: #000;
+            padding: 10px 20px;
+            text-decoration: none;
+            font-weight: bold;
+            border: 3px solid #ffff00;
+            display: inline-block;
+            margin: 5px;
+            box-shadow: 0 0 10px #ff00ff;
+            transition: all 0.3s;
+        }
+        
+        .button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 20px #00ffff;
+        }
+        
+        a { 
+            color: #00ffff; 
+            text-decoration: underline;
+        }
+        
+        a:visited { color: #ff00ff; }
+        a:hover { color: #ffff00; }
+        
+        .glitter {
+            display: inline-block;
+            animation: glitter 0.5s infinite;
+        }
+        
+        @keyframes glitter {
+            0%, 100% { color: #ff00ff; }
+            25% { color: #00ffff; }
+            50% { color: #ffff00; }
+            75% { color: #00ff00; }
+        }
+        
+        .marquee-box {
+            background: #ff00ff;
+            padding: 10px;
+            margin: 20px 0;
+            border: 2px solid #00ffff;
+            overflow: hidden;
+        }
+        
+        marquee {
+            color: #000;
+            font-weight: bold;
+            font-size: 18px;
+        }
+        
+        .show-item {
+            background: rgba(0, 255, 255, 0.2);
+            padding: 10px;
+            margin: 10px 0;
+            border-left: 5px solid #00ffff;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- HEADER -->
+        <h1>★ AIRBAG ★</h1>
+        <p style="text-align: center; font-size: 20px; color: #ffff00;">
+            🎸 The Greatest Band in Athens Ohio 🎸
+        </p>
+
+        <!-- PICTURE -->
+        <img src="images/uniondownstairs.png" alt="AIRBAG band photo" style="display: block; margin: 20px auto; max-width: 500px; border: 5px solid #ff00ff; box-shadow: 0 0 15px #00ffff;">
+        
+        <!-- SCROLLING MARQUEE -->
+        <div class="marquee-box">
+            <marquee behavior="scroll" direction="left">
+                EP DROPPING SOON! 🔜 🎵 🔥
+            </marquee>
+        </div>
+        
+        <!-- UNDER CONSTRUCTION -->
+        <p style="text-align: center; color: #ffff00; font-size: 18px; margin: 20px 0;">
+            ⚠️ WEBSITE UNDER CONSTRUCTION ⚠️
+        </p>
+        
+        <!-- ABOUT SECTION -->
+        <div class="section">
+            <h2>🎵 ABOUT US 🎵</h2>
+            <p style="margin-top: 15px;">
+                <strong>Members:</strong><br>
+                • Quinn Carmichael - Vocals/Guitar 🎤🎸<br>
+                • Davis Lewis - Bass 🐟🎸<br>
+                • Colter Mathis - Drums 🥁<br>
+                • Max Walker - Lead Guitar 🎸
+            </p>
+        </div>
+        
+        <!-- MUSIC PLAYER -->
+        <div class="section" style="text-align: center; background: #222;">
+            <h2 style="color: #ff00ff;">🎧 LISTEN TO OUR MUSIC 🎧</h2>
+            <p style="color: #00ffff; margin: 15px 0;">
+                Click below to check out our latest music!
+            </p>
+            <a href="#" class="button">▶ Spotify</a>
+            <a href="#" class="button">▶ Apple Music</a>
+        </div>
+        
+        <!-- SHOWS -->
+        <div class="section">
+            <h2>📅 UPCOMING SHOWS 📅</h2>
+            <div class="show-item">
+                <strong>Febuary 25th @ </strong>
+                <a href="https://theunionathens.com/upcoming-shows/">Union Bar</a>
+                <strong> - Athens, Ohio</strong>
+            </div>
+            <div class="show-item">
+                <strong>more coming soon...</strong>
+            </div>
+        </div>
+        
+        <!-- CONTACT -->
+        <div class="section">
+            <h2>💌 CONTACT US 💌</h2>
+            <p>
+                <strong>Email:</strong> <a href="mailto:AirbagAthens@gmail.com">AirbagAthens@gmail.com</a><br>
+                <strong>Social Media:</strong><br>
+                <a href="https://www.instagram.com/airbag.band/" class="button">INSTAGRAM</a>
+            </p>
+        </div>
+        
+        <!-- FOOTER -->
+        <div style="text-align: center; margin-top: 30px; padding-top: 20px; border-top: 3px dashed #00ffff; color: #00ffff;">
+            <p>© 2026 AIRBAG | All Rights Reserved | Best viewed in 800x600</p>
+            <p style="margin-top: 10px;">
+                Made with <span class="glitter">♥</span>
+            </p>
+        </div>
+    </div>
+</body>
+</html>
